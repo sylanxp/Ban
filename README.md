@@ -4,12 +4,6 @@
 
 > 💡 **推荐使用 BAN 客户端管理面板**:常用功能都在客户端里,更省事。[下载 BAN 客户端](https://daohang.xuili.com/ban-download.html)
 
-<p>
-  <a href="https://3yuedaohang.com">站长博客</a> ·
-  <a href="https://www.youtube.com/@zhanzhang3yue">YouTube</a> ·
-  <a href="https://3yuedaohang.com/cn2/banwagong">机器推荐</a>
-</p>
-
 ---
 
 ## 能做什么
