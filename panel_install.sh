@@ -365,7 +365,7 @@ purge_panel() {
     docker volume rm mysql_data backend_logs ban_caddy_data ban_caddy_config 2>/dev/null || true
     docker volume ls -q 2>/dev/null       | grep -E '(^|_)(mysql_data|backend_logs|ban_caddy_data|ban_caddy_config)$'       | xargs -r docker volume rm 2>/dev/null || true
     docker network rm gost-network 2>/dev/null || true
-    docker rmi -f ghcr.io/sylanxp/springboot-backend:latest ghcr.io/sylanxp/vite-frontend:latest mysql:5.7 2>/dev/null || true
+    docker rmi -f ghcr.io/sylanxp/ban-springboot-backend:latest ghcr.io/sylanxp/ban-vite-frontend:latest mysql:5.7 2>/dev/null || true
     # 只清悬空镜像(不动其他应用),回收磁盘
     docker image prune -f 2>/dev/null || true
   fi
