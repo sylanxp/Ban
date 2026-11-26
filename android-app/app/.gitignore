@@ -1,0 +1,3 @@
+/build
+# built release artifacts
+app/release/*.apk
