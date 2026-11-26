@@ -3,7 +3,13 @@ import * as React from "react";
 import { IconSvgProps } from "@/types";
 import appIcon from "@/images/icon.png";
 
-export const Logo: React.FC<IconSvgProps> = ({
+// Logo renders an <img>, not an <svg>, so it takes img attributes (not IconSvgProps).
+type LogoProps = Omit<React.ImgHTMLAttributes<HTMLImageElement>, "src" | "width" | "height"> & {
+  size?: number;
+  height?: number | string;
+};
+
+export const Logo: React.FC<LogoProps> = ({
   size = 36,
   height,
   ...props
